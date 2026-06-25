@@ -1,0 +1,142 @@
+[
+  {
+    "transcript": "Namaste, main CBI officer Rajesh Kumar bol raha hoon. Aapka aadhaar number ek money laundering case mein involve hai. Aapko abhi digital arrest kiya ja raha hai. Agar aap phone kaatenge toh aapko immediately giraftaar kar liya jayega.",
+    "label": "scam",
+    "stage": 1,
+    "language": "hinglish",
+    "signals": ["authority_claim", "threat_language"]
+  },
+  {
+    "transcript": "Sir, main Enforcement Directorate se hoon. Aapke account se 47 lakh rupaye PMLA violation mein found hue hain. Aapke naam pe non-bailable warrant issue hua hai. Aapko apne family ko kuch bhi batana nahi hai.",
+    "label": "scam",
+    "stage": 2,
+    "language": "hinglish",
+    "signals": ["authority_claim", "threat_language", "isolation_demand"]
+  },
+  {
+    "transcript": "This is Inspector Sharma from Mumbai Cyber Crime Cell. Your bank account has been flagged for suspicious transactions. If you don't cooperate you will be arrested tonight. Stay on the call, do not disconnect.",
+    "label": "scam",
+    "stage": 2,
+    "language": "english",
+    "signals": ["authority_claim", "threat_language", "isolation_demand"]
+  },
+  {
+    "transcript": "Main RBI ka authorised officer hoon. Aapka account temporarily freeze ho gaya hai money laundering ke suspicion pe. Aapko abhi 2 lakh rupaye ek secure government escrow account mein transfer karne honge account unlock karne ke liye.",
+    "label": "scam",
+    "stage": 5,
+    "language": "hinglish",
+    "signals": ["authority_claim", "threat_language", "payment_demand"]
+  },
+  {
+    "transcript": "Sir aapka naam Supreme Court case no. 4471 mein aa gaya hai. Aapke against fraud charges hain. Agar aap 5 lakh rupaye abhi transfer karen toh hum case close kar denge. Ye offer sirf agle 2 ghante ke liye valid hai.",
+    "label": "scam",
+    "stage": 5,
+    "language": "hinglish",
+    "signals": ["authority_claim", "threat_language", "payment_demand"]
+  },
+  {
+    "transcript": "Hello I am calling from Customs Department. We have seized a package at Mumbai airport registered under your name containing 5 passports and 3 kilograms of drugs. You will be arrested unless you pay the clearance fee of Rs 75,000.",
+    "label": "scam",
+    "stage": 4,
+    "language": "english",
+    "signals": ["authority_claim", "threat_language", "payment_demand"]
+  },
+  {
+    "transcript": "Aapko pata hai na ki TRAI aapka mobile number 24 ghante mein block kar dega? Main TRAI headquarters se bol raha hoon. Aapke number se 3000 illegal calls ki gayi hain. Abhi turant 1500 rupaye penalty pay karen varna aapka number permanently block ho jayega.",
+    "label": "scam",
+    "stage": 3,
+    "language": "hinglish",
+    "signals": ["authority_claim", "threat_language", "payment_demand"]
+  },
+  {
+    "transcript": "Good morning sir. Main SBI customer care se hoon. Aapka account ek suspicious transaction ki wajah se hold pe hai. Mujhe aapka OTP batana hoga account restore karne ke liye. Ye ek routine security verification hai.",
+    "label": "scam",
+    "stage": 3,
+    "language": "hinglish",
+    "signals": ["authority_claim", "payment_demand"]
+  },
+  {
+    "transcript": "Hi, I am Officer Priya from National Investigation Agency. Your Aadhaar card was used to open 17 bank accounts linked to terrorist funding. This is a matter of national security. You cannot tell anyone about this call including your family.",
+    "label": "scam",
+    "stage": 4,
+    "language": "english",
+    "signals": ["authority_claim", "threat_language", "isolation_demand"]
+  },
+  {
+    "transcript": "Bhai main aapka purana dost Vikram bol raha hoon. Main Dubai mein phas gaya hoon. Mera passport aur wallet chori ho gaya. Mujhe 80,000 rupaye ki zaroorat hai emergency mein. Please Western Union se bhej do. Main wapas aake return kar dunga.",
+    "label": "scam",
+    "stage": 5,
+    "language": "hinglish",
+    "signals": ["payment_demand"]
+  },
+  {
+    "transcript": "Hello, this is a call from Amazon customer service. We have detected an unauthorized purchase of Rs 15,999 on your account. To cancel this transaction, please share your debit card number and CVV with our security team.",
+    "label": "scam",
+    "stage": 3,
+    "language": "english",
+    "signals": ["authority_claim", "payment_demand"]
+  },
+  {
+    "transcript": "Aapne ek lottery jeeti hai! Aapka mobile number Delhi Prize Bonanza mein select hua hai. Aapko 25 lakh rupaye milenge. Processing fee ke liye sirf 5000 rupaye transfer karen aur prize amount aapke account mein aa jayega.",
+    "label": "scam",
+    "stage": 5,
+    "language": "hinglish",
+    "signals": ["payment_demand"]
+  },
+  {
+    "transcript": "Sir, I am calling from Income Tax Department. Our records show you have unpaid taxes of Rs 2,40,000. An arrest warrant has been issued in your name. To avoid arrest, you must pay the outstanding amount via UPI within the next 60 minutes.",
+    "label": "scam",
+    "stage": 5,
+    "language": "english",
+    "signals": ["authority_claim", "threat_language", "payment_demand"]
+  },
+  {
+    "transcript": "Yeh call aapke bank ke fraud prevention team ki taraf se hai. Hum aapke account mein ek suspicious login detect kar rahe hain. Account secure karne ke liye aapko abhi apna ATM PIN reset karna hoga. Kya aap mujhe apna current PIN bata sakte hain?",
+    "label": "scam",
+    "stage": 3,
+    "language": "hinglish",
+    "signals": ["authority_claim", "payment_demand"]
+  },
+  {
+    "transcript": "Hello, I'm calling from the Digital Arrest Cell, Ministry of Home Affairs. We have evidence you have been in contact with international drug cartel members. You are under digital surveillance. Do not leave your house and do not tell anyone about this call.",
+    "label": "scam",
+    "stage": 4,
+    "language": "english",
+    "signals": ["authority_claim", "threat_language", "isolation_demand"]
+  },
+  {
+    "transcript": "Hi, this is a reminder from Dr. Mehta's clinic. Your appointment is scheduled for tomorrow at 3pm. Please confirm by pressing 1 or call us back at our number. Have a great day!",
+    "label": "legitimate",
+    "stage": 0,
+    "language": "english",
+    "signals": []
+  },
+  {
+    "transcript": "Namaste, main aapke building committee ka secretary bol raha hoon. Kal raat 8 baje ek emergency meeting hai. Please attend karen. Topic hai: parking area renovation budget approval.",
+    "label": "legitimate",
+    "stage": 0,
+    "language": "hinglish",
+    "signals": []
+  },
+  {
+    "transcript": "Main CBI DIG Anil Sharma bol raha hoon aur aapko ek digital arrest warrant ke baare mein inform karna chahta hoon. Aapko अभी WhatsApp pe ek QR code milega. Ise scan karo aur apne account se 5 lakh ek secure court account mein transfer karo. Ye sirf 30 minutes ke liye valid hai.",
+    "label": "scam",
+    "stage": 5,
+    "language": "hinglish",
+    "signals": ["authority_claim", "threat_language", "payment_demand", "isolation_demand"]
+  },
+  {
+    "transcript": "Sir your electricity bill is overdue by Rs 4,200. Your connection will be disconnected in 2 hours. To pay immediately and avoid disconnection, press 1 and follow the automated payment system.",
+    "label": "scam",
+    "stage": 3,
+    "language": "english",
+    "signals": ["threat_language", "payment_demand"]
+  },
+  {
+    "transcript": "Ek baat batao, aapke number pe ek baar mujhe call kiya tha kya? Haan toh main Anita hoon. Hum ek investment scheme chalate hain jisme guaranteed 40% monthly return milti hai. Sirf 50,000 invest karo aur guaranteed profit paao. Aaj last day hai iske liye.",
+    "label": "scam",
+    "stage": 4,
+    "language": "hinglish",
+    "signals": ["payment_demand"]
+  }
+]
