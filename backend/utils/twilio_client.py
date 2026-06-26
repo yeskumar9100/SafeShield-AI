@@ -10,7 +10,10 @@ def is_configured() -> bool:
 def send_whatsapp_alert(to: str, message: str) -> bool:
     """Send a WhatsApp alert via Twilio. Returns True if sent, False if not configured."""
     if not is_configured():
-        print(f"[MOCK] WhatsApp alert to {to}: {message}")
+        try:
+            print(f"[MOCK] WhatsApp alert to {to}: {message}")
+        except UnicodeEncodeError:
+            print(f"[MOCK] WhatsApp alert to {to}: {message.encode('ascii', errors='replace').decode('ascii')}")
         return False
     try:
         from twilio.rest import Client
@@ -30,7 +33,10 @@ def send_whatsapp_alert(to: str, message: str) -> bool:
 def send_sms_alert(to: str, message: str) -> bool:
     """Send an SMS alert via Twilio. Returns True if sent, False if not configured."""
     if not is_configured():
-        print(f"[MOCK] SMS alert to {to}: {message}")
+        try:
+            print(f"[MOCK] SMS alert to {to}: {message}")
+        except UnicodeEncodeError:
+            print(f"[MOCK] SMS alert to {to}: {message.encode('ascii', errors='replace').decode('ascii')}")
         return False
     try:
         from twilio.rest import Client
@@ -44,3 +50,4 @@ def send_sms_alert(to: str, message: str) -> bool:
     except Exception as e:
         print(f"[Twilio Error] {e}")
         return False
+
